@@ -1,0 +1,15 @@
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Python environments
+venv/
+env/
+
+# React
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.local
